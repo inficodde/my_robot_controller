@@ -1,0 +1,27 @@
+[0.582s] Invoking command in '/home/mr_dynamo/myROS2_ws/build/my_robot_controller': PYTHONPATH=/home/mr_dynamo/myROS2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mr_dynamo/myROS2_ws/build/my_robot_controller/build --no-deps symlink_data
+[0.818s] running develop
+[0.928s] running egg_info
+[0.928s] creating my_robot_controller.egg-info
+[0.928s] writing my_robot_controller.egg-info/PKG-INFO
+[0.928s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[0.929s] writing entry points to my_robot_controller.egg-info/entry_points.txt
+[0.929s] writing requirements to my_robot_controller.egg-info/requires.txt
+[0.929s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[0.929s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[0.931s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[0.931s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[0.932s] running build_ext
+[0.932s] Creating /home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/python3.10/site-packages/my-robot-controller.egg-link (link to .)
+[0.933s] Installing draw_circle script to /home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/my_robot_controller
+[0.934s] Installing pose_subscriber script to /home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/my_robot_controller
+[0.934s] Installing test_node script to /home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/my_robot_controller
+[0.934s] Installing turtle_controller script to /home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/my_robot_controller
+[0.934s] 
+[0.934s] Installed /home/mr_dynamo/myROS2_ws/build/my_robot_controller
+[0.934s] running symlink_data
+[0.934s] creating /home/mr_dynamo/myROS2_ws/install/my_robot_controller/share/ament_index
+[0.934s] creating /home/mr_dynamo/myROS2_ws/install/my_robot_controller/share/ament_index/resource_index
+[0.935s] creating /home/mr_dynamo/myROS2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[0.935s] symbolically linking /home/mr_dynamo/myROS2_ws/build/my_robot_controller/resource/my_robot_controller -> /home/mr_dynamo/myROS2_ws/install/my_robot_controller/share/ament_index/resource_index/packages
+[0.935s] symbolically linking /home/mr_dynamo/myROS2_ws/build/my_robot_controller/package.xml -> /home/mr_dynamo/myROS2_ws/install/my_robot_controller/share/my_robot_controller
+[0.969s] Invoked command in '/home/mr_dynamo/myROS2_ws/build/my_robot_controller' returned '0': PYTHONPATH=/home/mr_dynamo/myROS2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mr_dynamo/myROS2_ws/install/my_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mr_dynamo/myROS2_ws/build/my_robot_controller/build --no-deps symlink_data
